@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Kiosk Mode
+Exec=/home/pancake/kiosk.sh
+X-GNOME-Autostart-enabled=true
